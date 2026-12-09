@@ -10,6 +10,12 @@ GitHub-konto med diverse repos relatert til et kurs innen programmering og web-t
 
 ## Ekstra
 
+* **Handleliste**
+
+  Første forsøk på et fullstendig KI-utviklet prosjekt, hvor chat prompts lager prosjektet (fra design-dokumenter) og endringer gjøres hovedsakelig fra prompt.
+
+  [ [Repo](https://github.com/Kodehodepode/viberun-2-handleliste) ]
+
 * **Pixel Drawer**
 
   Demonstrerer bruk av `MutationObservers` for å lage et "tegneprogram"
