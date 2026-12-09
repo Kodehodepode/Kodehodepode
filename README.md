@@ -4,7 +4,7 @@ GitHub-konto med diverse repos relatert til et kurs innen programmering og web-t
 
 ## Innhold
 
-* [Ekstra] - Diverse utenom pensumoppgavene
+* [Ekstra](#ekstra) - Diverse utenom pensumoppgavene
 * [Oppgaveløsninger / Innleveringer](#oppgaver--innleveringer) - Obligatoriske aktiviteter under kurset
 * [Notater](#notater) - Forklaringer/eksperimenter rundt undervisningen
 
