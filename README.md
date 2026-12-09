@@ -4,8 +4,17 @@ GitHub-konto med diverse repos relatert til et kurs innen programmering og web-t
 
 ## Innhold
 
+* [Ekstra] - Diverse utenom pensumoppgavene
 * [Oppgaveløsninger / Innleveringer](#oppgaver--innleveringer) - Obligatoriske aktiviteter under kurset
 * [Notater](#notater) - Forklaringer/eksperimenter rundt undervisningen
+
+## Ekstra
+
+* **Pixel Drawer**
+
+  Demonstrerer bruk av `MutationObservers` for å lage et "tegneprogram"
+
+  [ [Repo](https://github.com/Kodehodepode/pet-project-pixel-drawer) | [Live](https://kodehodepode.github.io/pet-project-pixel-drawer) ]
 
 ## Oppgaveløsninger / Innleveringer
 
